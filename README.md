@@ -16,7 +16,7 @@
 
 ### Current Projects
 
-- ♟️ [chessry](https://praxis-move-explainer.vercel.app/) - LLM-based move-by-move insights from PGN files
+- ♟️ [chessry](https://praxis-move-explainer.vercel.app/) - Chess training app
 - 😷 [asthmaguard](https://github.com/karikarisamuelzachary/asthmaguardv2) - Real-time health monitoring system for asthmatic patients
 - 🩺 [xai-health-risk-system](https://github.com/karikarisamuelzachary/xai-health-risk-system) - Health Risk and Disease Prediction System
 - 🌿 [agri-vision-ai](https://github.com/karikarisamuelzachary/agri-vision-ai) - Plant Risk and Disease Prediction System
